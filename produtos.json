@@ -38,7 +38,7 @@
       "status": "em preparação",
       "projeto": "mapa-botox",
       "paginas": [],
-      "hotmart": {}
+      "hotmart": { "9298933": "Mapa do Botox", "9298959": "Ficha de Avaliação e Marcação", "9298974": "Orientações de Pós" }
     },
     {
       "id": "enxoval",
@@ -58,15 +58,6 @@
         "204673": "Festa do Mesversário"
       },
       "cpa_max": 26.6
-    },
-    {
-      "id": "orie",
-      "nome": "OriE (nome provisório)",
-      "cor": "#d55181",
-      "status": "em preparação",
-      "projeto": "orie",
-      "paginas": [],
-      "hotmart": {}
     },
     {
       "id": "kit-sublimacao",
@@ -119,7 +110,12 @@
       "status": "em preparação",
       "projeto": "geladinho",
       "paginas": [],
-      "hotmart": {}
+      "hotmart": {
+        "212892": "Guia do Geladinho Gourmet",
+        "212894": "Planilha de Custo do Geladinho",
+        "212896": "Kit de Rótulo do Geladinho"
+      },
+      "cpa_max": 34.07
     },
     {
       "id": "enxoval-pl",
