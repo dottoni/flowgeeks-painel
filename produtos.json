@@ -35,9 +35,11 @@
       "id": "mapa-botox",
       "nome": "Mapa do Botox",
       "cor": "#199e70",
-      "status": "em preparação",
+      "status": "à venda",
       "projeto": "mapa-botox",
-      "paginas": [],
+      "paginas": [
+        "https://mapadobotox.merani.com.br/"
+      ],
       "hotmart": { "9298933": "Mapa do Botox", "9298959": "Ficha de Avaliação e Marcação", "9298974": "Orientações de Pós", "9313509": "Plano Gold" }
     },
     {
@@ -207,6 +209,11 @@
       "dia": "2026-11-19",
       "produto": "enxoval",
       "texto": "Anúncio novo demo_A1 leva direto à demo (/demo); o botão dos planos da demo devolve a origem do anúncio (UTMs, fbclid) à página"
+    },
+    {
+      "dia": "2026-12-17",
+      "produto": "mapa-botox",
+      "texto": "Página no ar em mapadobotox.merani.com.br: guia R$ 37, bumps R$ 27 e R$ 19, Plano Gold R$ 67; entrega na Digital Members"
     }
   ]
 }
