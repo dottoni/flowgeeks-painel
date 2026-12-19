@@ -239,6 +239,11 @@
       "dia": "2026-12-18",
       "produto": "mapa-botox",
       "texto": "Oferta extra nova no checkout: PrecificaHOF (planilha de precificação), R$ 37, terceiro item depois de Pós (R$ 19) e Ficha (R$ 27)"
+    },
+    {
+      "dia": "2026-12-18",
+      "produto": "mapa-botox",
+      "texto": "Plano Gold: página de pagamento nova (em branco, visual padrão) com o PrecificaHOF (R$ 37) como oferta extra"
     }
   ]
 }
