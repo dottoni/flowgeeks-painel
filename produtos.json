@@ -44,7 +44,8 @@
         "9298933": "Mapa do Botox",
         "9298959": "Ficha de Avaliação e Marcação",
         "9298974": "Orientações de Pós",
-        "9313509": "Plano Gold"
+        "9313509": "Plano Gold",
+        "9328077": "PrecificaHOF (oferta extra)"
       }
     },
     {
@@ -137,7 +138,7 @@
       "id": "precificahof",
       "nome": "PrecificaHOF",
       "cor": "#c9a96e",
-      "status": "em preparação",
+      "status": "à venda",
       "projeto": "precificahof",
       "paginas": [],
       "hotmart": {}
@@ -233,6 +234,11 @@
       "dia": "2026-12-18",
       "produto": "mapa-botox",
       "texto": "Preço novo: guia de R$ 37 para R$ 67 e Plano Gold de R$ 67 para R$ 97 (pedido da Marina, pode do Ottoni); bumps iguais"
+    },
+    {
+      "dia": "2026-12-18",
+      "produto": "mapa-botox",
+      "texto": "Oferta extra nova no checkout: PrecificaHOF (planilha de precificação), R$ 37, terceiro item depois de Pós (R$ 19) e Ficha (R$ 27)"
     }
   ]
 }
