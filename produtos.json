@@ -40,7 +40,12 @@
       "paginas": [
         "https://mapadobotox.merani.com.br/"
       ],
-      "hotmart": { "9298933": "Mapa do Botox", "9298959": "Ficha de Avaliação e Marcação", "9298974": "Orientações de Pós", "9313509": "Plano Gold" }
+      "hotmart": {
+        "9298933": "Mapa do Botox",
+        "9298959": "Ficha de Avaliação e Marcação",
+        "9298974": "Orientações de Pós",
+        "9313509": "Plano Gold"
+      }
     },
     {
       "id": "enxoval",
@@ -125,6 +130,15 @@
       "cor": "#b0473a",
       "status": "em preparação",
       "projeto": "enxoval",
+      "paginas": [],
+      "hotmart": {}
+    },
+    {
+      "id": "precificahof",
+      "nome": "PrecificaHOF",
+      "cor": "#c9a96e",
+      "status": "em preparação",
+      "projeto": "precificahof",
       "paginas": [],
       "hotmart": {}
     }
