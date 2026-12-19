@@ -45,7 +45,8 @@
         "9298959": "Ficha de Avaliação e Marcação",
         "9298974": "Orientações de Pós",
         "9313509": "Plano Gold",
-        "9328077": "PrecificaHOF (oferta extra)"
+        "9328077": "PrecificaHOF (oferta extra)",
+        "4561865": "Botox Full Face (pós-compra R$ 147)"
       }
     },
     {
@@ -253,6 +254,11 @@
       "dia": "2026-12-18",
       "produto": "mapa-botox",
       "texto": "Plano Gold: página de pagamento nova (em branco, visual padrão) com o PrecificaHOF (R$ 37) como oferta extra"
+    },
+    {
+      "dia": "2026-12-18",
+      "produto": "mapa-botox",
+      "texto": "Funil pós-compra ligado: oferta do curso Botox Full Face a R$ 147 depois da compra do Mapa"
     }
   ]
 }
