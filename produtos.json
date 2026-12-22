@@ -304,6 +304,11 @@
       "dia": "2026-12-22",
       "produto": "mapa-botox-es",
       "texto": "Preço fixo em dólar: Mapa US$ 20 (era R$ 67 convertido), bumps US$ 7 e US$ 5, Plan Gold US$ 30; página e checkout trocados"
+    },
+    {
+      "dia": "2026-12-22",
+      "produto": "mapa-botox",
+      "texto": "Página: contador diário (R$ 67 garantido hoje, até 23h59) na principal; 3 páginas teste no ar (/t/, /tc/ clara, /tm/ magenta) com topo novo para público frio; os 9 anúncios ativos passaram a levar para /tc/"
     }
-  ]
+]
 }
