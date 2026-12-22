@@ -50,6 +50,15 @@
       }
     },
     {
+      "id": "mapa-bioestimulador",
+      "nome": "Mapa do Bioestimulador (nome provisório)",
+      "cor": "#2a8fa8",
+      "status": "em preparação",
+      "projeto": "mapa-bioestimulador",
+      "paginas": [],
+      "hotmart": {}
+    },
+    {
       "id": "enxoval",
       "nome": "Bebê na Ponta do Lápis",
       "cor": "#c98500",
