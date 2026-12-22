@@ -53,7 +53,7 @@
       "id": "mapa-botox-es",
       "nome": "Mapa del Botox (espanhol)",
       "cor": "#199e70",
-      "status": "em preparação",
+      "status": "à venda",
       "projeto": "mapa-botox",
       "paginas": [
         "https://mapadelbotox.merani.com.br/"
@@ -294,6 +294,11 @@
       "dia": "2026-12-22",
       "produto": "mapa-botox-es",
       "texto": "Página em espanhol: Plan Gold ganhou o bônus exclusivo Guion de la primera atención (sem preço), no cartão do plano e nos termos"
+    },
+    {
+      "dia": "2026-12-22",
+      "produto": "mapa-botox-es",
+      "texto": "Mapa del Botox em espanhol à venda: página no ar, R$ 67, dois bumps e Plan Gold, só América Latina"
     }
   ]
 }
