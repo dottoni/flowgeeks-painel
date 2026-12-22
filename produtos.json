@@ -75,6 +75,15 @@
       "hotmart": {}
     },
     {
+      "id": "mapa-zonas-de-risco",
+      "nome": "Mapa das Zonas de Risco (nome provisório)",
+      "cor": "#b0413e",
+      "status": "em preparação",
+      "projeto": "mapa-zonas-de-risco",
+      "paginas": [],
+      "hotmart": {}
+    },
+    {
       "id": "enxoval",
       "nome": "Bebê na Ponta do Lápis",
       "cor": "#c98500",
