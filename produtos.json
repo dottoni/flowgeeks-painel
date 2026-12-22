@@ -50,6 +50,22 @@
       }
     },
     {
+      "id": "mapa-botox-es",
+      "nome": "Mapa del Botox (espanhol)",
+      "cor": "#199e70",
+      "status": "em preparação",
+      "projeto": "mapa-botox",
+      "paginas": [
+        "https://mapadelbotox.merani.com.br/"
+      ],
+      "hotmart": {
+        "9368674": "Mapa del Botox",
+        "9368766": "Ficha de Evaluación y Marcación",
+        "9368801": "Indicaciones Posprocedimiento",
+        "9368967": "Plan Gold"
+      }
+    },
+    {
       "id": "mapa-bioestimulador",
       "nome": "Mapa do Bioestimulador (nome provisório)",
       "cor": "#2a8fa8",
